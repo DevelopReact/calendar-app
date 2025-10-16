@@ -1,4 +1,4 @@
-React JS test task
+React JS test task:
 The task is to create a calendar with the ability to add events.
 Use this UI/UX design https://xd.adobe.com/spec/75bd36fc-a3d9-4efa-45ab-45cbd3c74063-038c/
 (password - ReactT est2019)
@@ -13,4 +13,17 @@ Features & Requirements:
 • Ability to delete events
 • Ability to drag and drop events
 • Ability to change months/weeks/dates on click
-All project must be uploaded to Github with using Github Pages
+All project must be uploaded to Github with using Github Pages.
+
+Stack:
+- React 19.1.1
+- TypeScript
+- React-hook-form
+- Yup
+- Zustand
+- React-color
+- TailwindCss
+
+
+  Deploy:
+  https://developreact.github.io/calendar-app/
