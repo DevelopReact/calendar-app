@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/calendarview.tsx","./src/components/eventdetails.tsx","./src/components/eventform.tsx","./src/store/eventstore.ts"],"version":"5.9.3"}

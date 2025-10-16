@@ -1,0 +1,197 @@
+@import "tailwindcss";
+
+/* FullCalendar Custom Styles */
+.fc {
+  font-family: inherit;
+}
+
+.fc-header-toolbar {
+  margin-bottom: 1.5em;
+}
+
+.fc-button {
+  background-color: #ffffff !important;
+  color: #111827 !important;
+  border: 1px solid #d1d5dc !important;
+  padding: 0.5em 1em;
+  border-radius: 0.375rem;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.fc-button:hover {
+  background-color: #f9fafb !important;
+  color: #111827 !important;
+}
+
+.fc-button-primary:not(:disabled).fc-button-active,
+.fc-button-primary:not(:disabled):active {
+  background-color: #ffffff !important;
+  color: #3b82f6 !important;
+  box-shadow: none !important;
+  outline: none !important;
+}
+
+.fc-today-button {
+  background-color: #ffffff !important;
+  color: #111827 !important;
+  border: none;
+}
+
+.fc-today-button:hover {
+  background-color: #f9fafb !important;
+  color: #111827 !important;
+}
+
+.fc-today-button:not(:disabled).fc-button-active,
+.fc-today-button:not(:disabled):active {
+  background-color: #ffffff !important;
+  color: #3b82f6 !important;
+  box-shadow: none !important;
+  outline: none !important;
+}
+
+/* Custom buttons (Back, Next) */
+.fc-button-customPrev:not(:disabled).fc-button-active,
+.fc-button-customPrev:not(:disabled):active,
+.fc-button-customNext:not(:disabled).fc-button-active,
+.fc-button-customNext:not(:disabled):active {
+  background-color: #ffffff !important;
+  color: #3b82f6 !important;
+  box-shadow: none !important;
+  outline: none !important;
+}
+
+/* Remove all box-shadows from active buttons in Today, Back, Next group */
+.fc-button:focus,
+.fc-button:active,
+.fc-button:focus-visible,
+.fc-button.fc-button-active {
+  box-shadow: none !important;
+  outline: none !important;
+  color: #3b82f6 !important;
+}
+
+.fc-event {
+  border-radius: 0.25rem;
+  padding: 0.125rem 0.375rem;
+  cursor: pointer;
+  border: none !important;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.fc-event:hover {
+  opacity: 0.9;
+}
+
+.fc-daygrid-event {
+  margin: 0.125rem 0.25rem;
+}
+
+.fc-timegrid-event {
+  border-radius: 0.25rem;
+  margin: 0.125rem 0.25rem;
+}
+
+.fc-event-title {
+  font-weight: 500;
+  padding: 0.125rem 0;
+}
+
+.fc-col-header-cell {
+  padding: 0.75rem 0;
+  font-weight: 600;
+  color: #374151;
+  background-color: #f9fafb;
+}
+
+.fc-daygrid-day {
+  background-color: #ffffff;
+}
+
+.fc-day-today {
+  background-color: #eff6ff !important;
+}
+
+.fc-daygrid-day-number {
+  color: #6b7280;
+  font-weight: 500;
+  padding: 0.5rem;
+}
+
+.fc-day-today .fc-daygrid-day-number {
+  color: #3b82f6;
+  font-weight: 700;
+}
+
+.fc-timegrid-slot {
+  height: 3em;
+}
+
+.fc-timegrid-slot-label {
+  font-size: 0.75rem;
+  color: #6b7280;
+}
+
+.fc-timegrid-col-events {
+  margin: 0.25rem;
+}
+
+.fc-scrollgrid {
+  border: 1px solid #e5e7eb;
+  border-radius: 0.5rem;
+}
+
+.fc-scrollgrid-section > td {
+  border-color: #e5e7eb;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .fc-header-toolbar {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .fc-toolbar-chunk {
+    display: flex;
+    gap: 0.25rem;
+  }
+
+  .fc-button {
+    padding: 0.375rem 0.75rem;
+    font-size: 0.875rem;
+  }
+}
+
+/* Custom scrollbar */
+.fc-scroller::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.fc-scroller::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+.fc-scroller::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+.fc-scroller::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Event overlap styling */
+.fc-event-selected {
+  opacity: 0.8;
+  box-shadow: 0 0 0 2px #3b82f6;
+}
+
+/* Loading state */
+.fc-loading {
+  display: none;
+}
